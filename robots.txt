@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://powerheatpro.onrender.com/sitemap.xml
