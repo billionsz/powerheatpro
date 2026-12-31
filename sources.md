@@ -30,3 +30,7 @@
 - Built-in overheat protection and enclosed ceramic heating plates without exposed red-glowing metal coils.
 - Practical electrical note from reviews: plug directly into a wall outlet rather than an extension cord or power strip, and avoid sharing a 15-amp circuit with other high-draw appliances.
 - Direct USA bundle pricing: 1x unit at $99.99, 2x pack at $79.99/unit ($159.98), 3x Home Bundle at $79.99/unit ($239.97), backed by a 30-day return policy on official orders.
+
+## Dec 31 update (2026-12-31)
+- Title kept in USA Website format
+- Official/public review source: Official Power Heat Pro reviews (reproduced at https://powerheatpro-heater.store/power-heat-pro-review)
